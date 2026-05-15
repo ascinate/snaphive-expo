@@ -5,25 +5,42 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const primary = '#E91E63';
+const secondary = '#9C27B0';
+const primaryGradient = ['#FF0080', '#7928CA'] as const; // More vibrant Pink to Purple
 
 export const Colors = {
   light: {
     text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
+    background: '#FFFFFF',
+    tint: primary,
     icon: '#687076',
     tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    tabIconSelected: primary,
+    primary: primary,
+    secondary: secondary,
+    primaryGradient: primaryGradient,
+    surface: '#F8F8F8',
+    border: '#E5E5E5',
+    error: '#FF3B30',
+    success: '#34C759',
+    surfaceSubtle: 'rgba(150, 150, 150, 0.05)',
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
+    text: '#FFFFFF',
+    background: '#000000',
+    tint: primary,
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    tabIconSelected: primary,
+    primary: primary,
+    secondary: secondary,
+    primaryGradient: primaryGradient,
+    surface: '#121212',
+    border: '#2C2C2E',
+    error: '#FF453A',
+    success: '#32D74B',
+    surfaceSubtle: 'rgba(255, 255, 255, 0.05)',
   },
 };
 

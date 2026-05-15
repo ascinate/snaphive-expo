@@ -1,0 +1,162 @@
+app/(auth)/login.tsx(160,17): error TS2322: Type '({ marginVertical: number; height: number; } | { backgroundColor: string; })[]' is not assignable to type 'ViewStyle'.
+  Types of property 'filter' are incompatible.
+    Type '{ <S extends { marginVertical: number; height: number; } | { backgroundColor: string; }>(predicate: (value: { marginVertical: number; height: number; } | { backgroundColor: string; }, index: number, array: ({ marginVertical: number; height: number; } | { ...; })[]) => value is S, thisArg?: any): S[]; (predicate: (va...' is not assignable to type 'string | readonly FilterFunction[] | undefined'.
+app/(auth)/otp.tsx(120,15): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: TextInputProps): TextInput', gave the following error.
+    Type '(ref: TextInput | null) => TextInput | null' is not assignable to type 'Ref<TextInput> | undefined'.
+      Type '(ref: TextInput | null) => TextInput | null' is not assignable to type '(instance: TextInput | null) => void | (() => VoidOrUndefinedOnly)'.
+        Type 'TextInput | null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+          Type 'null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+  Overload 2 of 2, '(props: TextInputProps, context: any): TextInput', gave the following error.
+    Type '(ref: TextInput | null) => TextInput | null' is not assignable to type 'Ref<TextInput> | undefined'.
+      Type '(ref: TextInput | null) => TextInput | null' is not assignable to type '(instance: TextInput | null) => void | (() => VoidOrUndefinedOnly)'.
+        Type 'TextInput | null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+          Type 'null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+app/(auth)/signup.tsx(58,28): error TS2339: Property 'phone' does not exist on type '{ name: string; email: string; password: string; }'.
+app/(tabs)/create.tsx(8,3): error TS2300: Duplicate identifier 'Image'.
+app/(tabs)/create.tsx(19,10): error TS2300: Duplicate identifier 'Image'.
+app/(tabs)/create.tsx(184,9): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ImageProps): Image', gave the following error.
+    Type '{ source: { uri: string; }; style: { width: number; height: number; borderRadius: number; marginRight: number; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+  Overload 2 of 2, '(props: ImageProps, context: any): Image', gave the following error.
+    Type '{ source: { uri: string; }; style: { width: number; height: number; borderRadius: number; marginRight: number; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+app/(tabs)/create.tsx(242,19): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ImageProps): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: "100%"; height: "100%"; }; contentFit: string; transition: number; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+  Overload 2 of 2, '(props: ImageProps, context: any): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: "100%"; height: "100%"; }; contentFit: string; transition: number; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+app/(tabs)/create.tsx(272,17): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ImageProps): Image', gave the following error.
+    Type '{ source: { uri: string; }; style: { width: number; height: number; borderRadius: number; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+  Overload 2 of 2, '(props: ImageProps, context: any): Image', gave the following error.
+    Type '{ source: { uri: string; }; style: { width: number; height: number; borderRadius: number; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+app/(tabs)/index.tsx(7,3): error TS2300: Duplicate identifier 'Image'.
+app/(tabs)/index.tsx(15,10): error TS2300: Duplicate identifier 'Image'.
+app/(tabs)/index.tsx(161,9): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: LinearGradientProps): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+app/(tabs)/index.tsx(224,15): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ImageProps): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: number; height: number; borderRadius: number; marginRight: number; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+  Overload 2 of 2, '(props: ImageProps, context: any): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: number; height: number; borderRadius: number; marginRight: number; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+app/(tabs)/index.tsx(251,13): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ImageProps): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: number; height: number; }; contentFit: string; transition: number; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+  Overload 2 of 2, '(props: ImageProps, context: any): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: number; height: number; }; contentFit: string; transition: number; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+app/(tabs)/index.tsx(311,33): error TS2551: Property 'emptyContainer' does not exist on type '{ container: { flex: number; }; listContent: { paddingBottom: number; }; headerContainer: { paddingBottom: number; }; topBar: { flexDirection: "row"; justifyContent: "space-between"; alignItems: "center"; paddingHorizontal: number; paddingVertical: number; }; ... 28 more ...; postDate: { ...; }; }'. Did you mean 'postContainer'?
+app/(tabs)/index.tsx(313,36): error TS2339: Property 'emptyText' does not exist on type '{ container: { flex: number; }; listContent: { paddingBottom: number; }; headerContainer: { paddingBottom: number; }; topBar: { flexDirection: "row"; justifyContent: "space-between"; alignItems: "center"; paddingHorizontal: number; paddingVertical: number; }; ... 28 more ...; postDate: { ...; }; }'.
+app/(tabs)/profile.tsx(1,8): error TS2300: Duplicate identifier 'React'.
+app/(tabs)/profile.tsx(1,17): error TS2300: Duplicate identifier 'useState'.
+app/(tabs)/profile.tsx(8,3): error TS2300: Duplicate identifier 'Image'.
+app/(tabs)/profile.tsx(13,10): error TS2300: Duplicate identifier 'Image'.
+app/(tabs)/profile.tsx(23,8): error TS2300: Duplicate identifier 'React'.
+app/(tabs)/profile.tsx(23,17): error TS2300: Duplicate identifier 'useState'.
+app/(tabs)/profile.tsx(121,15): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ImageProps): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: "100%"; height: "100%"; borderRadius: number; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+  Overload 2 of 2, '(props: ImageProps, context: any): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: "100%"; height: "100%"; borderRadius: number; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+app/(tabs)/profile.tsx(155,15): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: LinearGradientProps): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+app/hive/[id].tsx(7,3): error TS2300: Duplicate identifier 'Image'.
+app/hive/[id].tsx(15,10): error TS2300: Duplicate identifier 'Image'.
+app/hive/[id].tsx(290,9): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ImageProps): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: "100%"; height: "100%"; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+  Overload 2 of 2, '(props: ImageProps, context: any): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: "100%"; height: "100%"; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+app/hive/[id].tsx(343,8): error TS2304: Cannot find name 'LinearGradient'.
+app/hive/[id].tsx(348,9): error TS2304: Cannot find name 'LinearGradient'.
+app/hive/[id].tsx(375,10): error TS2304: Cannot find name 'FlatList'.
+app/hive/[id].tsx(377,26): error TS7031: Binding element 'item' implicitly has an 'any' type.
+app/hive/[id].tsx(377,32): error TS7031: Binding element 'index' implicitly has an 'any' type.
+app/hive/[id].tsx(378,26): error TS7006: Parameter '_' implicitly has an 'any' type.
+app/hive/[id].tsx(378,29): error TS7006: Parameter 'index' implicitly has an 'any' type.
+app/hive/[id].tsx(429,15): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ImageProps): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: number; height: number; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+  Overload 2 of 2, '(props: ImageProps, context: any): Image', gave the following error.
+    Type '{ source: { uri: any; }; style: { width: number; height: number; }; contentFit: string; }' is not assignable to type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+      Property 'contentFit' does not exist on type 'IntrinsicAttributes & IntrinsicClassAttributes<Image> & Readonly<ImageProps>'.
+app/index.tsx(79,17): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: LinearGradientProps): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+components/AutoSyncModal.tsx(113,37): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: LinearGradientProps): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+components/parallax-scroll-view.tsx(50,7): error TS2322: Type '{ backgroundColor: string | string[]; flex: number; }' is not assignable to type 'StyleProp<AnimatedStyle<StyleProp<ViewStyle>>>'.
+  Types of property 'backgroundColor' are incompatible.
+    Type 'string | string[]' is not assignable to type 'ColorValue | SharedValueDisableContravariance<string> | SharedValueDisableContravariance<OpaqueColorValue> | { ...; } | undefined'.
+      Type 'string[]' is not assignable to type 'ColorValue | SharedValueDisableContravariance<string> | SharedValueDisableContravariance<OpaqueColorValue> | { ...; } | undefined'.
+        Type 'string[]' is missing the following properties from type '{ toString: (() => string) | SharedValueDisableContravariance<() => string> | {}; valueOf: (() => symbol) | SharedValueDisableContravariance<() => symbol> | {}; readonly description: MaybeSharedValue<...> | undefined; [Symbol.toPrimitive]: ((hint: string) => symbol) | ... 1 more ... | {}; readonly [Symbol.toStringTa...': description, [Symbol.toPrimitive], [Symbol.toStringTag], __TYPE__
+components/themed-text.tsx(23,9): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: TextProps): Text', gave the following error.
+    Type '{ color: string | string[]; }' is not assignable to type 'TextStyle | Falsy | RegisteredStyle<TextStyle> | RecursiveArray<TextStyle | Falsy | RegisteredStyle<TextStyle>> | readonly (TextStyle | ... 1 more ... | RegisteredStyle<...>)[]'.
+      Types of property 'color' are incompatible.
+        Type 'string | string[]' is not assignable to type 'ColorValue | undefined'.
+          Type 'string[]' is not assignable to type 'ColorValue | undefined'.
+            Type 'string[]' is not assignable to type 'OpaqueColorValue'.
+              Type 'string[]' is not assignable to type 'symbol'.
+  Overload 2 of 2, '(props: TextProps, context: any): Text', gave the following error.
+    Type '{ color: string | string[]; }' is not assignable to type 'TextStyle | Falsy | RegisteredStyle<TextStyle> | RecursiveArray<TextStyle | Falsy | RegisteredStyle<TextStyle>> | readonly (TextStyle | ... 1 more ... | RegisteredStyle<...>)[]'.
+      Types of property 'color' are incompatible.
+        Type 'string | string[]' is not assignable to type 'ColorValue | undefined'.
+          Type 'string[]' is not assignable to type 'ColorValue | undefined'.
+            Type 'string[]' is not assignable to type 'OpaqueColorValue'.
+              Type 'string[]' is not assignable to type 'symbol'.
+components/themed-view.tsx(13,24): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ViewProps): View', gave the following error.
+    Type '{ backgroundColor: string | string[]; }' is not assignable to type 'ViewStyle | Falsy | RegisteredStyle<ViewStyle> | RecursiveArray<ViewStyle | Falsy | RegisteredStyle<ViewStyle>> | readonly (ViewStyle | ... 1 more ... | RegisteredStyle<...>)[]'.
+      Types of property 'backgroundColor' are incompatible.
+        Type 'string | string[]' is not assignable to type 'ColorValue | undefined'.
+          Type 'string[]' is not assignable to type 'ColorValue | undefined'.
+            Type 'string[]' is not assignable to type 'OpaqueColorValue'.
+              Type 'string[]' is not assignable to type 'symbol'.
+  Overload 2 of 2, '(props: ViewProps, context: any): View', gave the following error.
+    Type '{ backgroundColor: string | string[]; }' is not assignable to type 'ViewStyle | Falsy | RegisteredStyle<ViewStyle> | RecursiveArray<ViewStyle | Falsy | RegisteredStyle<ViewStyle>> | readonly (ViewStyle | ... 1 more ... | RegisteredStyle<...>)[]'.
+      Types of property 'backgroundColor' are incompatible.
+        Type 'string | string[]' is not assignable to type 'ColorValue | undefined'.
+          Type 'string[]' is not assignable to type 'ColorValue | undefined'.
+            Type 'string[]' is not assignable to type 'OpaqueColorValue'.
+              Type 'string[]' is not assignable to type 'symbol'.
+components/ThemedButton.tsx(91,11): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: LinearGradientProps): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
